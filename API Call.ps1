@@ -1,5 +1,5 @@
 
-$APIKey="9b9bc5f5-7e8e-eb5e-b834-58ba96034ca1" #change to yur API Key
+$APIKey="YOUR-API-KEY" #change to yur API Key
 $ServiceID="45" #change to your Service ID
 
 $BaseURL="http://localhost/api" #change to your au2mator URL
