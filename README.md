@@ -6,7 +6,9 @@ PowerShell templates for building your own services for the **au2mator Self-Serv
 
 | File | Use it for |
 |---|---|
-| Template v1-5.ps1 | **Recommended service template** (type: *New Service*). Includes stored credentials, a Teams card, mail with German umlauts, and mail sending through the Graph API. |
+| Template v2-0.ps1 | **Recommended service template** (type: *New Service*). Code Template V 2.0 with the au2mator Hook (au2mator 5.0.8 or later), `a2m_` variables, authentication through KeyVault, stored credentials or Azure Automation variables, log levels, and mails in several languages through the Graph API or SMTP. All au2mator service repos use this template. |
+| Question v2-0.ps1 | Template for a **PowerShell question** in the same V 2.0 style (hook, KeyVault/Stored/Other authentication, texts in German and English). |
+| Template v1-5.ps1 | Previous service template (type: *New Service*). Includes stored credentials, a Teams card, mail with German umlauts, and mail sending through the Graph API. |
 | Template v1-6-DEV.ps1 | Development version of the next template with global mail settings. Teams integration is still being tested, so use it only if you want to try it. |
 | Template v1-3.ps1, Template v1-4.ps1 | Older template versions (v1.4 added the Teams card). Kept for existing services. |
 | Question v1-1.ps1 | Template for a **PowerShell question**, the script that fills a dropdown in a form with live data. |
